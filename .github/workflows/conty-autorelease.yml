@@ -38,7 +38,7 @@ jobs:
 
       - uses: dev-drprasad/delete-tag-and-release@v1.0
         with:
-         tag_name: continuous
+         tag_name: job
          github_token: ${{ secrets.GITHUB_TOKEN }}
          delete_release: true
 
@@ -52,5 +52,5 @@ jobs:
           files: ./conty.sh*
           prerelease: true
           draft: false
-          tag_name: continuous
-          name: Continuous build
+          tag_name: job
+          name: job build
