@@ -45,7 +45,7 @@ jobs:
       - uses: rickstaa/action-create-tag@v1
         id: "tag_create"
         with:
-          tag: "continuous"
+          tag: "job"
 
       - uses: softprops/action-gh-release@v1
         with:
