@@ -16,7 +16,8 @@ PACKAGES=(
 	vulkan-icd-loader lib32-vulkan-icd-loader vulkan-mesa-layers
 	lib32-vulkan-mesa-layers mesa-utils vulkan-tools libva-utils lib32-mesa-utils
 	# misc
-	gamemode lib32-gamemode mangohud lib32-mangohud xorg-xrandr
+	gamemode lib32-gamemode mangohud lib32-mangohud lib32-libxrandr lib32-libxi lib32-fontconfig
+	lib32-glu lib32-libvorbis
 )
 
 # If you want to install AUR packages, specify them in this variable
